@@ -1,0 +1,31 @@
+<div class="app-shell">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="app-header">
+    <div class="app-header__content">
+      <p class="app-header__eyebrow">Comercio electrónico · Operaciones</p>
+      <h1>Centro de seguimiento de órdenes</h1>
+      <p class="app-header__description">
+        Consulta los cambios de estado publicados por el servicio de órdenes.
+        La vista incorpora los nuevos eventos sin necesidad de recargar la página.
+      </p>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="app-main" tabindex="-1">
+    <router-outlet></router-outlet>
+  </main>
+
+  <noscript>
+    <p role="alert">
+      Esta aplicación necesita JavaScript para mantener la conexión con el
+      flujo de eventos de las órdenes.
+    </p>
+  </noscript>
+
+  <footer class="app-footer">
+    <p>
+      Cada orden muestra el estado correspondiente al último evento válido recibido.
+    </p>
+  </footer>
+</div>
